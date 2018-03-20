@@ -1,4 +1,4 @@
-1. Gather required materials. See <THIS PAGE> for a list of parts I used.
+1. Gather required materials. See https://github.com/JustBru00/GlobeControllerServer/wiki/Parts-Used for a list of parts I used.
 2. Install raspbian on your SD card for the raspberry pi if you haven't already. Make sure to enable SSH as it will make your life much easier. I used the headless version of raspbian although that is not required. 
 3. Use the script from https://github.com/unixabg/RPI-Wireless-Hotspot to create a wifi hotspot with the Pi. This allows easy connection for GlobeControllerClients and easy SSH access. 
 4. Transfer a runnable jar of this software from the releases page to the Pi.
